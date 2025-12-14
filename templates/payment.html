@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Theatre Payment</title>
+    <style>
+        body { font-family: sans-serif; display: flex; justify-content: center; align-items: center; height: 100vh; background-color: #f0f2f5; }
+        .card { background: white; padding: 2rem; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); width: 100%; max-width: 400px; text-align: center; }
+        h1 { color: #333; }
+        .details { margin: 20px 0; text-align: left; }
+        .price { font-size: 1.5rem; font-weight: bold; color: #2ecc71; margin: 20px 0; }
+        button { background-color: #007bff; color: white; border: none; padding: 12px 24px; font-size: 1rem; border-radius: 4px; cursor: pointer; width: 100%; }
+        button:hover { background-color: #0056b3; }
+        .success { color: #2ecc71; display: none; }
+    </style>
+</head>
+<body>
+    <div class="card" id="payment-card">
+        <h1>Confirm Booking</h1>
+        <div class="details">
+            <p><strong>Movie:</strong> {{ booking.title }}</p>
+            <p><strong>Time:</strong> {{ booking.start_time }}</p>
+            <p><strong>Seats:</strong> {{ booking.seats_count }}</p>
+            <p><strong>Ticket ID:</strong> {{ booking.id }}</p>
+        </div>
+        <div class="price">Total: ₹{{ booking.price * booking.seats_count }}</div>
+        <button onclick="processPayment()">Pay Now</button>
+    </div>
+    
+    <div class="card success" id="success-card">
+        <h1 style="color: #2ecc71;">Payment Successful!</h1>
+        <p>Your booking is confirmed.</p>
+        <p>You will receive an SMS shortly.</p>
+    </div>
+
+    <script>
+        function processPayment() {
+            const btn = document.querySelector('button');
+            btn.disabled = true;
+            btn.innerText = "Processing...";
+            
+            fetch('/payment/confirm/{{ booking.id }}', {
+                method: 'POST'
+            })
+            .then(response => response.json())
+            .then(data => {
+                if (data.status === 'success') {
+                    document.getElementById('payment-card').style.display = 'none';
+                    document.getElementById('success-card').style.display = 'block';
+                } else {
+                    alert('Payment failed: ' + data.message);
+                    btn.disabled = false;
+                    btn.innerText = "Pay Now";
+                }
+            })
+            .catch(error => {
+                alert('Error: ' + error);
+                btn.disabled = false;
+                btn.innerText = "Pay Now";
+            });
+        }
+    </script>
+</body>
+</html>

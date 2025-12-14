@@ -1,0 +1,100 @@
+{% extends "base.html" %}
+
+{% block title %}Bookings Management{% endblock %}
+
+{% block content %}
+<div class="card">
+    <div class="card-header">
+        <h1 class="card-title">Bookings Management</h1>
+        <div style="display: flex; gap: 0.5rem;">
+            <a href="{{ url_for('bookings') }}"
+                class="btn btn-sm {% if status_filter == 'all' %}btn-primary{% else %}btn-secondary{% endif %}">All</a>
+            <a href="{{ url_for('bookings', status='pending') }}"
+                class="btn btn-sm {% if status_filter == 'pending' %}btn-primary{% else %}btn-secondary{% endif %}">Pending</a>
+            <a href="{{ url_for('bookings', status='confirmed') }}"
+                class="btn btn-sm {% if status_filter == 'confirmed' %}btn-primary{% else %}btn-secondary{% endif %}">Confirmed</a>
+            <a href="{{ url_for('bookings', status='cancelled') }}"
+                class="btn btn-sm {% if status_filter == 'cancelled' %}btn-primary{% else %}btn-secondary{% endif %}">Cancelled</a>
+        </div>
+    </div>
+
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Movie</th>
+                    <th>Showtime</th>
+                    <th>Seats</th>
+                    <th>Count</th>
+                    <th>Amount</th>
+                    <th>Phone</th>
+                    <th>Booking Time</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for booking in bookings %}
+                <tr>
+                    <td>#{{ booking.id }}</td>
+                    <td><strong>{{ booking.title }}</strong></td>
+                    <td>{{ booking.start_time }}</td>
+                    <td>{{ booking.seats }}</td>
+                    <td>{{ booking.seats_count }}</td>
+                    <td><strong>₹{{ "%.2f"|format(booking.price * booking.seats_count) }}</strong></td>
+                    <td>{{ booking.phone_number or 'N/A' }}</td>
+                    <td>{{ booking.booking_time }}</td>
+                    <td>
+                        {% if booking.status == 'confirmed' %}
+                        <span class="badge badge-success">Confirmed</span>
+                        {% elif booking.status == 'pending' %}
+                        <span class="badge badge-warning">Pending</span>
+                        {% else %}
+                        <span class="badge badge-danger">Cancelled</span>
+                        {% endif %}
+                    </td>
+                    <td>
+                        {% if booking.status == 'pending' %}
+                        <button class="btn btn-success btn-sm"
+                            onclick="updateStatus({{ booking.id }}, 'confirmed')">Confirm</button>
+                        <button class="btn btn-danger btn-sm"
+                            onclick="updateStatus({{ booking.id }}, 'cancelled')">Cancel</button>
+                        {% elif booking.status == 'confirmed' %}
+                        <button class="btn btn-danger btn-sm"
+                            onclick="updateStatus({{ booking.id }}, 'cancelled')">Cancel</button>
+                        {% else %}
+                        <span style="color: var(--text-light);">—</span>
+                        {% endif %}
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+
+        {% if not bookings %}
+        <p style="color: var(--text-light); text-align: center; padding: 2rem;">No bookings found.</p>
+        {% endif %}
+    </div>
+</div>
+
+<script>
+    function updateStatus(bookingId, status) {
+        const statusText = status.charAt(0).toUpperCase() + status.slice(1);
+        if (confirm(`Are you sure you want to ${status} booking #${bookingId}?`)) {
+            const form = document.createElement('form');
+            form.method = 'POST';
+            form.action = `/admin/bookings/update_status/${bookingId}`;
+
+            const input = document.createElement('input');
+            input.type = 'hidden';
+            input.name = 'status';
+            input.value = status;
+            form.appendChild(input);
+
+            document.body.appendChild(form);
+            form.submit();
+        }
+    }
+</script>
+{% endblock %}

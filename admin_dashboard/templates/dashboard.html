@@ -1,0 +1,87 @@
+{% extends "base.html" %}
+
+{% block title %}Dashboard{% endblock %}
+
+{% block content %}
+<h1 style="margin-bottom: 2rem; font-size: 2rem; font-weight: 700;">Dashboard Overview</h1>
+
+<div class="stats-grid">
+    <div class="stat-card" style="border-left-color: var(--primary);">
+        <div class="stat-label">Total Movies</div>
+        <div class="stat-value">{{ stats.total_movies }}</div>
+    </div>
+
+    <div class="stat-card" style="border-left-color: var(--success);">
+        <div class="stat-label">Total Screens</div>
+        <div class="stat-value">{{ stats.total_screens }}</div>
+    </div>
+
+    <div class="stat-card" style="border-left-color: var(--warning);">
+        <div class="stat-label">Total Bookings</div>
+        <div class="stat-value">{{ stats.total_bookings }}</div>
+    </div>
+
+    <div class="stat-card" style="border-left-color: var(--success);">
+        <div class="stat-label">Confirmed Bookings</div>
+        <div class="stat-value">{{ stats.confirmed_bookings }}</div>
+    </div>
+
+    <div class="stat-card" style="border-left-color: var(--danger);">
+        <div class="stat-label">Pending Payments</div>
+        <div class="stat-value">{{ stats.pending_bookings }}</div>
+    </div>
+
+    <div class="stat-card" style="border-left-color: var(--primary);">
+        <div class="stat-label">Total Revenue</div>
+        <div class="stat-value">₹{{ "%.2f"|format(stats.total_revenue) }}</div>
+    </div>
+</div>
+
+<div class="card">
+    <div class="card-header">
+        <h2 class="card-title">Recent Bookings</h2>
+        <a href="{{ url_for('bookings') }}" class="btn btn-primary btn-sm">View All</a>
+    </div>
+
+    {% if recent_bookings %}
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Movie</th>
+                    <th>Showtime</th>
+                    <th>Seats</th>
+                    <th>Amount</th>
+                    <th>Status</th>
+                    <th>Phone</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for booking in recent_bookings %}
+                <tr>
+                    <td>#{{ booking.id }}</td>
+                    <td>{{ booking.title }}</td>
+                    <td>{{ booking.start_time }}</td>
+                    <td>{{ booking.seats }}</td>
+                    <td>₹{{ "%.2f"|format(booking.price * booking.seats_count) }}</td>
+                    <td>
+                        {% if booking.status == 'confirmed' %}
+                        <span class="badge badge-success">Confirmed</span>
+                        {% elif booking.status == 'pending' %}
+                        <span class="badge badge-warning">Pending</span>
+                        {% else %}
+                        <span class="badge badge-danger">Cancelled</span>
+                        {% endif %}
+                    </td>
+                    <td>{{ booking.phone_number or 'N/A' }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+    {% else %}
+    <p style="color: var(--text-light); text-align: center; padding: 2rem;">No bookings yet.</p>
+    {% endif %}
+</div>
+{% endblock %}

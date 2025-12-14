@@ -1,0 +1,142 @@
+{% extends "base.html" %}
+
+{% block title %}Movies Management{% endblock %}
+
+{% block content %}
+<div class="card">
+    <div class="card-header">
+        <h1 class="card-title">Movies Management</h1>
+        <button class="btn btn-primary" onclick="openAddModal()">+ Add Movie</button>
+    </div>
+
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Title</th>
+                    <th>Language</th>
+                    <th>Genre</th>
+                    <th>Duration (mins)</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for movie in movies %}
+                <tr>
+                    <td>{{ movie.id }}</td>
+                    <td><strong>{{ movie.title }}</strong></td>
+                    <td>{{ movie.language }}</td>
+                    <td>{{ movie.genre }}</td>
+                    <td>{{ movie.duration_minutes }}</td>
+                    <td>
+                        <button class="btn btn-warning btn-sm"
+                            onclick="openEditModal({{ movie.id }}, '{{ movie.title }}', '{{ movie.language }}', '{{ movie.genre }}', {{ movie.duration_minutes }})">Edit</button>
+                        <button class="btn btn-danger btn-sm"
+                            onclick="deleteMovie({{ movie.id }}, '{{ movie.title }}')">Delete</button>
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<!-- Add Movie Modal -->
+<div id="addModal" class="modal">
+    <div class="modal-content">
+        <div class="modal-header">
+            <h2 class="modal-title">Add New Movie</h2>
+            <button class="close-btn" onclick="closeAddModal()">&times;</button>
+        </div>
+        <form action="{{ url_for('add_movie') }}" method="POST">
+            <div class="form-group">
+                <label>Title</label>
+                <input type="text" name="title" required>
+            </div>
+            <div class="form-group">
+                <label>Language</label>
+                <input type="text" name="language" required>
+            </div>
+            <div class="form-group">
+                <label>Genre</label>
+                <input type="text" name="genre" required>
+            </div>
+            <div class="form-group">
+                <label>Duration (minutes)</label>
+                <input type="number" name="duration_minutes" required>
+            </div>
+            <button type="submit" class="btn btn-primary">Add Movie</button>
+        </form>
+    </div>
+</div>
+
+<!-- Edit Movie Modal -->
+<div id="editModal" class="modal">
+    <div class="modal-content">
+        <div class="modal-header">
+            <h2 class="modal-title">Edit Movie</h2>
+            <button class="close-btn" onclick="closeEditModal()">&times;</button>
+        </div>
+        <form id="editForm" method="POST">
+            <div class="form-group">
+                <label>Title</label>
+                <input type="text" name="title" id="edit_title" required>
+            </div>
+            <div class="form-group">
+                <label>Language</label>
+                <input type="text" name="language" id="edit_language" required>
+            </div>
+            <div class="form-group">
+                <label>Genre</label>
+                <input type="text" name="genre" id="edit_genre" required>
+            </div>
+            <div class="form-group">
+                <label>Duration (minutes)</label>
+                <input type="number" name="duration_minutes" id="edit_duration" required>
+            </div>
+            <button type="submit" class="btn btn-primary">Update Movie</button>
+        </form>
+    </div>
+</div>
+
+<script>
+    function openAddModal() {
+        document.getElementById('addModal').classList.add('active');
+    }
+
+    function closeAddModal() {
+        document.getElementById('addModal').classList.remove('active');
+    }
+
+    function openEditModal(id, title, language, genre, duration) {
+        document.getElementById('edit_title').value = title;
+        document.getElementById('edit_language').value = language;
+        document.getElementById('edit_genre').value = genre;
+        document.getElementById('edit_duration').value = duration;
+        document.getElementById('editForm').action = `/admin/movies/update/${id}`;
+        document.getElementById('editModal').classList.add('active');
+    }
+
+    function closeEditModal() {
+        document.getElementById('editModal').classList.remove('active');
+    }
+
+    function deleteMovie(id, title) {
+        if (confirm(`Are you sure you want to delete "${title}"?`)) {
+            const form = document.createElement('form');
+            form.method = 'POST';
+            form.action = `/admin/movies/delete/${id}`;
+            document.body.appendChild(form);
+            form.submit();
+        }
+    }
+
+    // Close modals on outside click
+    window.onclick = function (event) {
+        if (event.target.classList.contains('modal')) {
+            event.target.classList.remove('active');
+        }
+    }
+</script>
+{% endblock %}

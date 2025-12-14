@@ -1,0 +1,160 @@
+{% extends "base.html" %}
+
+{% block title %}Showtimes Management{% endblock %}
+
+{% block content %}
+<div class="card">
+    <div class="card-header">
+        <h1 class="card-title">Showtimes Management</h1>
+        <button class="btn btn-primary" onclick="openAddModal()">+ Add Showtime</button>
+    </div>
+
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Movie</th>
+                    <th>Screen</th>
+                    <th>Start Time</th>
+                    <th>Price (₹)</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for showtime in showtimes %}
+                <tr>
+                    <td>{{ showtime.id }}</td>
+                    <td><strong>{{ showtime.movie_title }}</strong></td>
+                    <td>{{ showtime.screen_name }}</td>
+                    <td>{{ showtime.start_time }}</td>
+                    <td>₹{{ "%.2f"|format(showtime.price) }}</td>
+                    <td>
+                        <button class="btn btn-warning btn-sm"
+                            onclick="openEditModal({{ showtime.id }}, {{ showtime.movie_id }}, {{ showtime.screen_id }}, '{{ showtime.start_time }}', {{ showtime.price }})">Edit</button>
+                        <button class="btn btn-danger btn-sm"
+                            onclick="deleteShowtime({{ showtime.id }}, '{{ showtime.movie_title }}', '{{ showtime.start_time }}')">Delete</button>
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<!-- Add Showtime Modal -->
+<div id="addModal" class="modal">
+    <div class="modal-content">
+        <div class="modal-header">
+            <h2 class="modal-title">Add New Showtime</h2>
+            <button class="close-btn" onclick="closeAddModal()">&times;</button>
+        </div>
+        <form action="{{ url_for('add_showtime') }}" method="POST">
+            <div class="form-group">
+                <label>Movie</label>
+                <select name="movie_id" required>
+                    <option value="">Select Movie</option>
+                    {% for movie in movies %}
+                    <option value="{{ movie.id }}">{{ movie.title }} ({{ movie.language }})</option>
+                    {% endfor %}
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Screen</label>
+                <select name="screen_id" required>
+                    <option value="">Select Screen</option>
+                    {% for screen in screens %}
+                    <option value="{{ screen.id }}">{{ screen.name }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Start Time</label>
+                <input type="datetime-local" name="start_time" required>
+            </div>
+            <div class="form-group">
+                <label>Price (₹)</label>
+                <input type="number" step="0.01" name="price" required>
+            </div>
+            <button type="submit" class="btn btn-primary">Add Showtime</button>
+        </form>
+    </div>
+</div>
+
+<!-- Edit Showtime Modal -->
+<div id="editModal" class="modal">
+    <div class="modal-content">
+        <div class="modal-header">
+            <h2 class="modal-title">Edit Showtime</h2>
+            <button class="close-btn" onclick="closeEditModal()">&times;</button>
+        </div>
+        <form id="editForm" method="POST">
+            <div class="form-group">
+                <label>Movie</label>
+                <select name="movie_id" id="edit_movie_id" required>
+                    {% for movie in movies %}
+                    <option value="{{ movie.id }}">{{ movie.title }} ({{ movie.language }})</option>
+                    {% endfor %}
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Screen</label>
+                <select name="screen_id" id="edit_screen_id" required>
+                    {% for screen in screens %}
+                    <option value="{{ screen.id }}">{{ screen.name }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Start Time</label>
+                <input type="datetime-local" name="start_time" id="edit_start_time" required>
+            </div>
+            <div class="form-group">
+                <label>Price (₹)</label>
+                <input type="number" step="0.01" name="price" id="edit_price" required>
+            </div>
+            <button type="submit" class="btn btn-primary">Update Showtime</button>
+        </form>
+    </div>
+</div>
+
+<script>
+    function openAddModal() {
+        document.getElementById('addModal').classList.add('active');
+    }
+
+    function closeAddModal() {
+        document.getElementById('addModal').classList.remove('active');
+    }
+
+    function openEditModal(id, movie_id, screen_id, start_time, price) {
+        document.getElementById('edit_movie_id').value = movie_id;
+        document.getElementById('edit_screen_id').value = screen_id;
+        // Convert datetime to local format for input
+        document.getElementById('edit_start_time').value = start_time.replace(' ', 'T').substring(0, 16);
+        document.getElementById('edit_price').value = price;
+        document.getElementById('editForm').action = `/admin/showtimes/update/${id}`;
+        document.getElementById('editModal').classList.add('active');
+    }
+
+    function closeEditModal() {
+        document.getElementById('editModal').classList.remove('active');
+    }
+
+    function deleteShowtime(id, movie, time) {
+        if (confirm(`Are you sure you want to delete showtime for "${movie}" at ${time}?`)) {
+            const form = document.createElement('form');
+            form.method = 'POST';
+            form.action = `/admin/showtimes/delete/${id}`;
+            document.body.appendChild(form);
+            form.submit();
+        }
+    }
+
+    window.onclick = function (event) {
+        if (event.target.classList.contains('modal')) {
+            event.target.classList.remove('active');
+        }
+    }
+</script>
+{% endblock %}

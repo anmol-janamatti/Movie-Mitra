@@ -1,0 +1,2206 @@
+{
+  "movies": [
+    {
+      "id": 2,
+      "title": "KGF Chapter 2",
+      "language": "Kannada",
+      "genre": "Action",
+      "duration_minutes": 180
+    },
+    {
+      "id": 4,
+      "title": "Avengers: Endgame",
+      "language": "English",
+      "genre": "Sci-Fi",
+      "duration_minutes": 180
+    }
+  ],
+  "screens": [
+    {
+      "id": 1,
+      "name": "Screen 1",
+      "capacity": 200
+    },
+    {
+      "id": 2,
+      "name": "Screen 2",
+      "capacity": 150
+    }
+  ],
+  "showtimes": [
+    {
+      "id": 1,
+      "movie_id": 1,
+      "screen_id": 1,
+      "start_time": "2025-12-01 10:00:00",
+      "price": 200.0
+    },
+    {
+      "id": 2,
+      "movie_id": 3,
+      "screen_id": 2,
+      "start_time": "2025-12-01 11:00:00",
+      "price": 250.0
+    },
+    {
+      "id": 3,
+      "movie_id": 4,
+      "screen_id": 1,
+      "start_time": "2025-12-02T18:00",
+      "price": 300.0
+    },
+    {
+      "id": 4,
+      "movie_id": 2,
+      "screen_id": 2,
+      "start_time": "2025-12-02T18:00",
+      "price": 200.0
+    },
+    {
+      "id": 5,
+      "movie_id": 5,
+      "screen_id": 1,
+      "start_time": "2025-12-01 18:00:00",
+      "price": 280.0
+    },
+    {
+      "id": 6,
+      "movie_id": 1,
+      "screen_id": 2,
+      "start_time": "2025-12-01 19:00:00",
+      "price": 200.0
+    },
+    {
+      "id": 7,
+      "movie_id": 1,
+      "screen_id": 1,
+      "start_time": "2025-12-02 10:00:00",
+      "price": 200.0
+    }
+  ],
+  "bookings": [
+    {
+      "id": 1,
+      "call_sid": "TEST_SEAT_1",
+      "showtime_id": 1,
+      "seats_count": 2,
+      "booking_time": "2025-11-30 21:27:48",
+      "status": "pending",
+      "phone_number": "+1234567890"
+    },
+    {
+      "id": 2,
+      "call_sid": "TEST_CHAT_SESSION",
+      "showtime_id": 4,
+      "seats_count": 1,
+      "booking_time": "2025-11-30 21:43:00",
+      "status": "cancelled",
+      "phone_number": "+1234567890"
+    },
+    {
+      "id": 3,
+      "call_sid": "CA02a06dfc492aa96d86bcd270ea7848c1",
+      "showtime_id": 1,
+      "seats_count": 2,
+      "booking_time": "2025-11-30 21:49:44",
+      "status": "pending",
+      "phone_number": "+917975685934"
+    },
+    {
+      "id": 4,
+      "call_sid": "TEST_SIMPLE",
+      "showtime_id": 1,
+      "seats_count": 1,
+      "booking_time": "2025-11-30 21:53:58",
+      "status": "pending",
+      "phone_number": "+1234567890"
+    },
+    {
+      "id": 5,
+      "call_sid": "VERIFY_FIX_SESSION",
+      "showtime_id": 5,
+      "seats_count": 1,
+      "booking_time": "2025-12-01 10:15:24",
+      "status": "pending",
+      "phone_number": "+1234567890"
+    },
+    {
+      "id": 6,
+      "call_sid": "CA479819ec49b94aa6a1cf0a1f8bc91d61",
+      "showtime_id": 4,
+      "seats_count": 1,
+      "booking_time": "2025-12-01 10:29:42",
+      "status": "confirmed",
+      "phone_number": "+917975685934"
+    },
+    {
+      "id": 7,
+      "call_sid": "TEST_FIX",
+      "showtime_id": 1,
+      "seats_count": 1,
+      "booking_time": "2025-12-01 10:32:53",
+      "status": "confirmed",
+      "phone_number": "+1234567890"
+    },
+    {
+      "id": 8,
+      "call_sid": "CAa44939bdb406926f0b0a801caf358993",
+      "showtime_id": 1,
+      "seats_count": 1,
+      "booking_time": "2025-12-01 10:41:11",
+      "status": "confirmed",
+      "phone_number": "+917975685934"
+    }
+  ],
+  "seats": [
+    {
+      "id": 1,
+      "screen_id": 1,
+      "row": "A",
+      "number": 1,
+      "section": "front"
+    },
+    {
+      "id": 2,
+      "screen_id": 1,
+      "row": "A",
+      "number": 2,
+      "section": "front"
+    },
+    {
+      "id": 3,
+      "screen_id": 1,
+      "row": "A",
+      "number": 3,
+      "section": "front"
+    },
+    {
+      "id": 4,
+      "screen_id": 1,
+      "row": "A",
+      "number": 4,
+      "section": "front"
+    },
+    {
+      "id": 5,
+      "screen_id": 1,
+      "row": "A",
+      "number": 5,
+      "section": "front"
+    },
+    {
+      "id": 6,
+      "screen_id": 1,
+      "row": "A",
+      "number": 6,
+      "section": "front"
+    },
+    {
+      "id": 7,
+      "screen_id": 1,
+      "row": "A",
+      "number": 7,
+      "section": "front"
+    },
+    {
+      "id": 8,
+      "screen_id": 1,
+      "row": "A",
+      "number": 8,
+      "section": "front"
+    },
+    {
+      "id": 9,
+      "screen_id": 1,
+      "row": "A",
+      "number": 9,
+      "section": "front"
+    },
+    {
+      "id": 10,
+      "screen_id": 1,
+      "row": "A",
+      "number": 10,
+      "section": "front"
+    },
+    {
+      "id": 11,
+      "screen_id": 1,
+      "row": "B",
+      "number": 1,
+      "section": "front"
+    },
+    {
+      "id": 12,
+      "screen_id": 1,
+      "row": "B",
+      "number": 2,
+      "section": "front"
+    },
+    {
+      "id": 13,
+      "screen_id": 1,
+      "row": "B",
+      "number": 3,
+      "section": "front"
+    },
+    {
+      "id": 14,
+      "screen_id": 1,
+      "row": "B",
+      "number": 4,
+      "section": "front"
+    },
+    {
+      "id": 15,
+      "screen_id": 1,
+      "row": "B",
+      "number": 5,
+      "section": "front"
+    },
+    {
+      "id": 16,
+      "screen_id": 1,
+      "row": "B",
+      "number": 6,
+      "section": "front"
+    },
+    {
+      "id": 17,
+      "screen_id": 1,
+      "row": "B",
+      "number": 7,
+      "section": "front"
+    },
+    {
+      "id": 18,
+      "screen_id": 1,
+      "row": "B",
+      "number": 8,
+      "section": "front"
+    },
+    {
+      "id": 19,
+      "screen_id": 1,
+      "row": "B",
+      "number": 9,
+      "section": "front"
+    },
+    {
+      "id": 20,
+      "screen_id": 1,
+      "row": "B",
+      "number": 10,
+      "section": "front"
+    },
+    {
+      "id": 31,
+      "screen_id": 1,
+      "row": "D",
+      "number": 1,
+      "section": "front"
+    },
+    {
+      "id": 32,
+      "screen_id": 1,
+      "row": "D",
+      "number": 2,
+      "section": "front"
+    },
+    {
+      "id": 33,
+      "screen_id": 1,
+      "row": "D",
+      "number": 3,
+      "section": "front"
+    },
+    {
+      "id": 34,
+      "screen_id": 1,
+      "row": "D",
+      "number": 4,
+      "section": "front"
+    },
+    {
+      "id": 35,
+      "screen_id": 1,
+      "row": "D",
+      "number": 5,
+      "section": "front"
+    },
+    {
+      "id": 36,
+      "screen_id": 1,
+      "row": "D",
+      "number": 6,
+      "section": "front"
+    },
+    {
+      "id": 37,
+      "screen_id": 1,
+      "row": "D",
+      "number": 7,
+      "section": "front"
+    },
+    {
+      "id": 38,
+      "screen_id": 1,
+      "row": "D",
+      "number": 8,
+      "section": "front"
+    },
+    {
+      "id": 39,
+      "screen_id": 1,
+      "row": "D",
+      "number": 9,
+      "section": "front"
+    },
+    {
+      "id": 40,
+      "screen_id": 1,
+      "row": "D",
+      "number": 10,
+      "section": "front"
+    },
+    {
+      "id": 41,
+      "screen_id": 1,
+      "row": "E",
+      "number": 1,
+      "section": "middle"
+    },
+    {
+      "id": 42,
+      "screen_id": 1,
+      "row": "E",
+      "number": 2,
+      "section": "middle"
+    },
+    {
+      "id": 43,
+      "screen_id": 1,
+      "row": "E",
+      "number": 3,
+      "section": "middle"
+    },
+    {
+      "id": 44,
+      "screen_id": 1,
+      "row": "E",
+      "number": 4,
+      "section": "middle"
+    },
+    {
+      "id": 45,
+      "screen_id": 1,
+      "row": "E",
+      "number": 5,
+      "section": "middle"
+    },
+    {
+      "id": 46,
+      "screen_id": 1,
+      "row": "E",
+      "number": 6,
+      "section": "middle"
+    },
+    {
+      "id": 47,
+      "screen_id": 1,
+      "row": "E",
+      "number": 7,
+      "section": "middle"
+    },
+    {
+      "id": 48,
+      "screen_id": 1,
+      "row": "E",
+      "number": 8,
+      "section": "middle"
+    },
+    {
+      "id": 49,
+      "screen_id": 1,
+      "row": "E",
+      "number": 9,
+      "section": "middle"
+    },
+    {
+      "id": 50,
+      "screen_id": 1,
+      "row": "E",
+      "number": 10,
+      "section": "middle"
+    },
+    {
+      "id": 51,
+      "screen_id": 1,
+      "row": "E",
+      "number": 11,
+      "section": "middle"
+    },
+    {
+      "id": 52,
+      "screen_id": 1,
+      "row": "E",
+      "number": 12,
+      "section": "middle"
+    },
+    {
+      "id": 53,
+      "screen_id": 1,
+      "row": "F",
+      "number": 1,
+      "section": "middle"
+    },
+    {
+      "id": 54,
+      "screen_id": 1,
+      "row": "F",
+      "number": 2,
+      "section": "middle"
+    },
+    {
+      "id": 55,
+      "screen_id": 1,
+      "row": "F",
+      "number": 3,
+      "section": "middle"
+    },
+    {
+      "id": 56,
+      "screen_id": 1,
+      "row": "F",
+      "number": 4,
+      "section": "middle"
+    },
+    {
+      "id": 57,
+      "screen_id": 1,
+      "row": "F",
+      "number": 5,
+      "section": "middle"
+    },
+    {
+      "id": 58,
+      "screen_id": 1,
+      "row": "F",
+      "number": 6,
+      "section": "middle"
+    },
+    {
+      "id": 59,
+      "screen_id": 1,
+      "row": "F",
+      "number": 7,
+      "section": "middle"
+    },
+    {
+      "id": 60,
+      "screen_id": 1,
+      "row": "F",
+      "number": 8,
+      "section": "middle"
+    },
+    {
+      "id": 61,
+      "screen_id": 1,
+      "row": "F",
+      "number": 9,
+      "section": "middle"
+    },
+    {
+      "id": 62,
+      "screen_id": 1,
+      "row": "F",
+      "number": 10,
+      "section": "middle"
+    },
+    {
+      "id": 63,
+      "screen_id": 1,
+      "row": "F",
+      "number": 11,
+      "section": "middle"
+    },
+    {
+      "id": 64,
+      "screen_id": 1,
+      "row": "F",
+      "number": 12,
+      "section": "middle"
+    },
+    {
+      "id": 65,
+      "screen_id": 1,
+      "row": "G",
+      "number": 1,
+      "section": "middle"
+    },
+    {
+      "id": 66,
+      "screen_id": 1,
+      "row": "G",
+      "number": 2,
+      "section": "middle"
+    },
+    {
+      "id": 67,
+      "screen_id": 1,
+      "row": "G",
+      "number": 3,
+      "section": "middle"
+    },
+    {
+      "id": 68,
+      "screen_id": 1,
+      "row": "G",
+      "number": 4,
+      "section": "middle"
+    },
+    {
+      "id": 69,
+      "screen_id": 1,
+      "row": "G",
+      "number": 5,
+      "section": "middle"
+    },
+    {
+      "id": 70,
+      "screen_id": 1,
+      "row": "G",
+      "number": 6,
+      "section": "middle"
+    },
+    {
+      "id": 71,
+      "screen_id": 1,
+      "row": "G",
+      "number": 7,
+      "section": "middle"
+    },
+    {
+      "id": 72,
+      "screen_id": 1,
+      "row": "G",
+      "number": 8,
+      "section": "middle"
+    },
+    {
+      "id": 73,
+      "screen_id": 1,
+      "row": "G",
+      "number": 9,
+      "section": "middle"
+    },
+    {
+      "id": 74,
+      "screen_id": 1,
+      "row": "G",
+      "number": 10,
+      "section": "middle"
+    },
+    {
+      "id": 75,
+      "screen_id": 1,
+      "row": "G",
+      "number": 11,
+      "section": "middle"
+    },
+    {
+      "id": 76,
+      "screen_id": 1,
+      "row": "G",
+      "number": 12,
+      "section": "middle"
+    },
+    {
+      "id": 77,
+      "screen_id": 1,
+      "row": "H",
+      "number": 1,
+      "section": "middle"
+    },
+    {
+      "id": 78,
+      "screen_id": 1,
+      "row": "H",
+      "number": 2,
+      "section": "middle"
+    },
+    {
+      "id": 79,
+      "screen_id": 1,
+      "row": "H",
+      "number": 3,
+      "section": "middle"
+    },
+    {
+      "id": 80,
+      "screen_id": 1,
+      "row": "H",
+      "number": 4,
+      "section": "middle"
+    },
+    {
+      "id": 81,
+      "screen_id": 1,
+      "row": "H",
+      "number": 5,
+      "section": "middle"
+    },
+    {
+      "id": 82,
+      "screen_id": 1,
+      "row": "H",
+      "number": 6,
+      "section": "middle"
+    },
+    {
+      "id": 83,
+      "screen_id": 1,
+      "row": "H",
+      "number": 7,
+      "section": "middle"
+    },
+    {
+      "id": 84,
+      "screen_id": 1,
+      "row": "H",
+      "number": 8,
+      "section": "middle"
+    },
+    {
+      "id": 85,
+      "screen_id": 1,
+      "row": "H",
+      "number": 9,
+      "section": "middle"
+    },
+    {
+      "id": 86,
+      "screen_id": 1,
+      "row": "H",
+      "number": 10,
+      "section": "middle"
+    },
+    {
+      "id": 87,
+      "screen_id": 1,
+      "row": "H",
+      "number": 11,
+      "section": "middle"
+    },
+    {
+      "id": 88,
+      "screen_id": 1,
+      "row": "H",
+      "number": 12,
+      "section": "middle"
+    },
+    {
+      "id": 89,
+      "screen_id": 1,
+      "row": "I",
+      "number": 1,
+      "section": "back"
+    },
+    {
+      "id": 90,
+      "screen_id": 1,
+      "row": "I",
+      "number": 2,
+      "section": "back"
+    },
+    {
+      "id": 91,
+      "screen_id": 1,
+      "row": "I",
+      "number": 3,
+      "section": "back"
+    },
+    {
+      "id": 92,
+      "screen_id": 1,
+      "row": "I",
+      "number": 4,
+      "section": "back"
+    },
+    {
+      "id": 93,
+      "screen_id": 1,
+      "row": "I",
+      "number": 5,
+      "section": "back"
+    },
+    {
+      "id": 94,
+      "screen_id": 1,
+      "row": "I",
+      "number": 6,
+      "section": "back"
+    },
+    {
+      "id": 95,
+      "screen_id": 1,
+      "row": "I",
+      "number": 7,
+      "section": "back"
+    },
+    {
+      "id": 96,
+      "screen_id": 1,
+      "row": "I",
+      "number": 8,
+      "section": "back"
+    },
+    {
+      "id": 97,
+      "screen_id": 1,
+      "row": "I",
+      "number": 9,
+      "section": "back"
+    },
+    {
+      "id": 98,
+      "screen_id": 1,
+      "row": "I",
+      "number": 10,
+      "section": "back"
+    },
+    {
+      "id": 99,
+      "screen_id": 1,
+      "row": "I",
+      "number": 11,
+      "section": "back"
+    },
+    {
+      "id": 100,
+      "screen_id": 1,
+      "row": "I",
+      "number": 12,
+      "section": "back"
+    },
+    {
+      "id": 101,
+      "screen_id": 1,
+      "row": "I",
+      "number": 13,
+      "section": "back"
+    },
+    {
+      "id": 102,
+      "screen_id": 1,
+      "row": "I",
+      "number": 14,
+      "section": "back"
+    },
+    {
+      "id": 103,
+      "screen_id": 1,
+      "row": "I",
+      "number": 15,
+      "section": "back"
+    },
+    {
+      "id": 104,
+      "screen_id": 1,
+      "row": "J",
+      "number": 1,
+      "section": "back"
+    },
+    {
+      "id": 105,
+      "screen_id": 1,
+      "row": "J",
+      "number": 2,
+      "section": "back"
+    },
+    {
+      "id": 106,
+      "screen_id": 1,
+      "row": "J",
+      "number": 3,
+      "section": "back"
+    },
+    {
+      "id": 107,
+      "screen_id": 1,
+      "row": "J",
+      "number": 4,
+      "section": "back"
+    },
+    {
+      "id": 108,
+      "screen_id": 1,
+      "row": "J",
+      "number": 5,
+      "section": "back"
+    },
+    {
+      "id": 109,
+      "screen_id": 1,
+      "row": "J",
+      "number": 6,
+      "section": "back"
+    },
+    {
+      "id": 110,
+      "screen_id": 1,
+      "row": "J",
+      "number": 7,
+      "section": "back"
+    },
+    {
+      "id": 111,
+      "screen_id": 1,
+      "row": "J",
+      "number": 8,
+      "section": "back"
+    },
+    {
+      "id": 112,
+      "screen_id": 1,
+      "row": "J",
+      "number": 9,
+      "section": "back"
+    },
+    {
+      "id": 113,
+      "screen_id": 1,
+      "row": "J",
+      "number": 10,
+      "section": "back"
+    },
+    {
+      "id": 114,
+      "screen_id": 1,
+      "row": "J",
+      "number": 11,
+      "section": "back"
+    },
+    {
+      "id": 115,
+      "screen_id": 1,
+      "row": "J",
+      "number": 12,
+      "section": "back"
+    },
+    {
+      "id": 116,
+      "screen_id": 1,
+      "row": "J",
+      "number": 13,
+      "section": "back"
+    },
+    {
+      "id": 117,
+      "screen_id": 1,
+      "row": "J",
+      "number": 14,
+      "section": "back"
+    },
+    {
+      "id": 118,
+      "screen_id": 1,
+      "row": "J",
+      "number": 15,
+      "section": "back"
+    },
+    {
+      "id": 119,
+      "screen_id": 1,
+      "row": "K",
+      "number": 1,
+      "section": "back"
+    },
+    {
+      "id": 120,
+      "screen_id": 1,
+      "row": "K",
+      "number": 2,
+      "section": "back"
+    },
+    {
+      "id": 121,
+      "screen_id": 1,
+      "row": "K",
+      "number": 3,
+      "section": "back"
+    },
+    {
+      "id": 122,
+      "screen_id": 1,
+      "row": "K",
+      "number": 4,
+      "section": "back"
+    },
+    {
+      "id": 123,
+      "screen_id": 1,
+      "row": "K",
+      "number": 5,
+      "section": "back"
+    },
+    {
+      "id": 124,
+      "screen_id": 1,
+      "row": "K",
+      "number": 6,
+      "section": "back"
+    },
+    {
+      "id": 125,
+      "screen_id": 1,
+      "row": "K",
+      "number": 7,
+      "section": "back"
+    },
+    {
+      "id": 126,
+      "screen_id": 1,
+      "row": "K",
+      "number": 8,
+      "section": "back"
+    },
+    {
+      "id": 127,
+      "screen_id": 1,
+      "row": "K",
+      "number": 9,
+      "section": "back"
+    },
+    {
+      "id": 128,
+      "screen_id": 1,
+      "row": "K",
+      "number": 10,
+      "section": "back"
+    },
+    {
+      "id": 129,
+      "screen_id": 1,
+      "row": "K",
+      "number": 11,
+      "section": "back"
+    },
+    {
+      "id": 130,
+      "screen_id": 1,
+      "row": "K",
+      "number": 12,
+      "section": "back"
+    },
+    {
+      "id": 131,
+      "screen_id": 1,
+      "row": "K",
+      "number": 13,
+      "section": "back"
+    },
+    {
+      "id": 132,
+      "screen_id": 1,
+      "row": "K",
+      "number": 14,
+      "section": "back"
+    },
+    {
+      "id": 133,
+      "screen_id": 1,
+      "row": "K",
+      "number": 15,
+      "section": "back"
+    },
+    {
+      "id": 134,
+      "screen_id": 1,
+      "row": "L",
+      "number": 1,
+      "section": "back"
+    },
+    {
+      "id": 135,
+      "screen_id": 1,
+      "row": "L",
+      "number": 2,
+      "section": "back"
+    },
+    {
+      "id": 136,
+      "screen_id": 1,
+      "row": "L",
+      "number": 3,
+      "section": "back"
+    },
+    {
+      "id": 137,
+      "screen_id": 1,
+      "row": "L",
+      "number": 4,
+      "section": "back"
+    },
+    {
+      "id": 138,
+      "screen_id": 1,
+      "row": "L",
+      "number": 5,
+      "section": "back"
+    },
+    {
+      "id": 139,
+      "screen_id": 1,
+      "row": "L",
+      "number": 6,
+      "section": "back"
+    },
+    {
+      "id": 140,
+      "screen_id": 1,
+      "row": "L",
+      "number": 7,
+      "section": "back"
+    },
+    {
+      "id": 141,
+      "screen_id": 1,
+      "row": "L",
+      "number": 8,
+      "section": "back"
+    },
+    {
+      "id": 142,
+      "screen_id": 1,
+      "row": "L",
+      "number": 9,
+      "section": "back"
+    },
+    {
+      "id": 143,
+      "screen_id": 1,
+      "row": "L",
+      "number": 10,
+      "section": "back"
+    },
+    {
+      "id": 144,
+      "screen_id": 1,
+      "row": "L",
+      "number": 11,
+      "section": "back"
+    },
+    {
+      "id": 145,
+      "screen_id": 1,
+      "row": "L",
+      "number": 12,
+      "section": "back"
+    },
+    {
+      "id": 146,
+      "screen_id": 1,
+      "row": "L",
+      "number": 13,
+      "section": "back"
+    },
+    {
+      "id": 147,
+      "screen_id": 1,
+      "row": "L",
+      "number": 14,
+      "section": "back"
+    },
+    {
+      "id": 148,
+      "screen_id": 1,
+      "row": "L",
+      "number": 15,
+      "section": "back"
+    },
+    {
+      "id": 149,
+      "screen_id": 2,
+      "row": "A",
+      "number": 1,
+      "section": "front"
+    },
+    {
+      "id": 150,
+      "screen_id": 2,
+      "row": "A",
+      "number": 2,
+      "section": "front"
+    },
+    {
+      "id": 151,
+      "screen_id": 2,
+      "row": "A",
+      "number": 3,
+      "section": "front"
+    },
+    {
+      "id": 152,
+      "screen_id": 2,
+      "row": "A",
+      "number": 4,
+      "section": "front"
+    },
+    {
+      "id": 153,
+      "screen_id": 2,
+      "row": "A",
+      "number": 5,
+      "section": "front"
+    },
+    {
+      "id": 154,
+      "screen_id": 2,
+      "row": "A",
+      "number": 6,
+      "section": "front"
+    },
+    {
+      "id": 155,
+      "screen_id": 2,
+      "row": "A",
+      "number": 7,
+      "section": "front"
+    },
+    {
+      "id": 156,
+      "screen_id": 2,
+      "row": "A",
+      "number": 8,
+      "section": "front"
+    },
+    {
+      "id": 157,
+      "screen_id": 2,
+      "row": "A",
+      "number": 9,
+      "section": "front"
+    },
+    {
+      "id": 158,
+      "screen_id": 2,
+      "row": "A",
+      "number": 10,
+      "section": "front"
+    },
+    {
+      "id": 159,
+      "screen_id": 2,
+      "row": "B",
+      "number": 1,
+      "section": "front"
+    },
+    {
+      "id": 160,
+      "screen_id": 2,
+      "row": "B",
+      "number": 2,
+      "section": "front"
+    },
+    {
+      "id": 161,
+      "screen_id": 2,
+      "row": "B",
+      "number": 3,
+      "section": "front"
+    },
+    {
+      "id": 162,
+      "screen_id": 2,
+      "row": "B",
+      "number": 4,
+      "section": "front"
+    },
+    {
+      "id": 163,
+      "screen_id": 2,
+      "row": "B",
+      "number": 5,
+      "section": "front"
+    },
+    {
+      "id": 164,
+      "screen_id": 2,
+      "row": "B",
+      "number": 6,
+      "section": "front"
+    },
+    {
+      "id": 165,
+      "screen_id": 2,
+      "row": "B",
+      "number": 7,
+      "section": "front"
+    },
+    {
+      "id": 166,
+      "screen_id": 2,
+      "row": "B",
+      "number": 8,
+      "section": "front"
+    },
+    {
+      "id": 167,
+      "screen_id": 2,
+      "row": "B",
+      "number": 9,
+      "section": "front"
+    },
+    {
+      "id": 168,
+      "screen_id": 2,
+      "row": "B",
+      "number": 10,
+      "section": "front"
+    },
+    {
+      "id": 169,
+      "screen_id": 2,
+      "row": "C",
+      "number": 1,
+      "section": "front"
+    },
+    {
+      "id": 170,
+      "screen_id": 2,
+      "row": "C",
+      "number": 2,
+      "section": "front"
+    },
+    {
+      "id": 171,
+      "screen_id": 2,
+      "row": "C",
+      "number": 3,
+      "section": "front"
+    },
+    {
+      "id": 172,
+      "screen_id": 2,
+      "row": "C",
+      "number": 4,
+      "section": "front"
+    },
+    {
+      "id": 173,
+      "screen_id": 2,
+      "row": "C",
+      "number": 5,
+      "section": "front"
+    },
+    {
+      "id": 174,
+      "screen_id": 2,
+      "row": "C",
+      "number": 6,
+      "section": "front"
+    },
+    {
+      "id": 175,
+      "screen_id": 2,
+      "row": "C",
+      "number": 7,
+      "section": "front"
+    },
+    {
+      "id": 176,
+      "screen_id": 2,
+      "row": "C",
+      "number": 8,
+      "section": "front"
+    },
+    {
+      "id": 177,
+      "screen_id": 2,
+      "row": "C",
+      "number": 9,
+      "section": "front"
+    },
+    {
+      "id": 178,
+      "screen_id": 2,
+      "row": "C",
+      "number": 10,
+      "section": "front"
+    },
+    {
+      "id": 179,
+      "screen_id": 2,
+      "row": "D",
+      "number": 1,
+      "section": "front"
+    },
+    {
+      "id": 180,
+      "screen_id": 2,
+      "row": "D",
+      "number": 2,
+      "section": "front"
+    },
+    {
+      "id": 181,
+      "screen_id": 2,
+      "row": "D",
+      "number": 3,
+      "section": "front"
+    },
+    {
+      "id": 182,
+      "screen_id": 2,
+      "row": "D",
+      "number": 4,
+      "section": "front"
+    },
+    {
+      "id": 183,
+      "screen_id": 2,
+      "row": "D",
+      "number": 5,
+      "section": "front"
+    },
+    {
+      "id": 184,
+      "screen_id": 2,
+      "row": "D",
+      "number": 6,
+      "section": "front"
+    },
+    {
+      "id": 185,
+      "screen_id": 2,
+      "row": "D",
+      "number": 7,
+      "section": "front"
+    },
+    {
+      "id": 186,
+      "screen_id": 2,
+      "row": "D",
+      "number": 8,
+      "section": "front"
+    },
+    {
+      "id": 187,
+      "screen_id": 2,
+      "row": "D",
+      "number": 9,
+      "section": "front"
+    },
+    {
+      "id": 188,
+      "screen_id": 2,
+      "row": "D",
+      "number": 10,
+      "section": "front"
+    },
+    {
+      "id": 189,
+      "screen_id": 2,
+      "row": "E",
+      "number": 1,
+      "section": "middle"
+    },
+    {
+      "id": 190,
+      "screen_id": 2,
+      "row": "E",
+      "number": 2,
+      "section": "middle"
+    },
+    {
+      "id": 191,
+      "screen_id": 2,
+      "row": "E",
+      "number": 3,
+      "section": "middle"
+    },
+    {
+      "id": 192,
+      "screen_id": 2,
+      "row": "E",
+      "number": 4,
+      "section": "middle"
+    },
+    {
+      "id": 193,
+      "screen_id": 2,
+      "row": "E",
+      "number": 5,
+      "section": "middle"
+    },
+    {
+      "id": 194,
+      "screen_id": 2,
+      "row": "E",
+      "number": 6,
+      "section": "middle"
+    },
+    {
+      "id": 195,
+      "screen_id": 2,
+      "row": "E",
+      "number": 7,
+      "section": "middle"
+    },
+    {
+      "id": 196,
+      "screen_id": 2,
+      "row": "E",
+      "number": 8,
+      "section": "middle"
+    },
+    {
+      "id": 197,
+      "screen_id": 2,
+      "row": "E",
+      "number": 9,
+      "section": "middle"
+    },
+    {
+      "id": 198,
+      "screen_id": 2,
+      "row": "E",
+      "number": 10,
+      "section": "middle"
+    },
+    {
+      "id": 199,
+      "screen_id": 2,
+      "row": "E",
+      "number": 11,
+      "section": "middle"
+    },
+    {
+      "id": 200,
+      "screen_id": 2,
+      "row": "E",
+      "number": 12,
+      "section": "middle"
+    },
+    {
+      "id": 201,
+      "screen_id": 2,
+      "row": "F",
+      "number": 1,
+      "section": "middle"
+    },
+    {
+      "id": 202,
+      "screen_id": 2,
+      "row": "F",
+      "number": 2,
+      "section": "middle"
+    },
+    {
+      "id": 203,
+      "screen_id": 2,
+      "row": "F",
+      "number": 3,
+      "section": "middle"
+    },
+    {
+      "id": 204,
+      "screen_id": 2,
+      "row": "F",
+      "number": 4,
+      "section": "middle"
+    },
+    {
+      "id": 205,
+      "screen_id": 2,
+      "row": "F",
+      "number": 5,
+      "section": "middle"
+    },
+    {
+      "id": 206,
+      "screen_id": 2,
+      "row": "F",
+      "number": 6,
+      "section": "middle"
+    },
+    {
+      "id": 207,
+      "screen_id": 2,
+      "row": "F",
+      "number": 7,
+      "section": "middle"
+    },
+    {
+      "id": 208,
+      "screen_id": 2,
+      "row": "F",
+      "number": 8,
+      "section": "middle"
+    },
+    {
+      "id": 209,
+      "screen_id": 2,
+      "row": "F",
+      "number": 9,
+      "section": "middle"
+    },
+    {
+      "id": 210,
+      "screen_id": 2,
+      "row": "F",
+      "number": 10,
+      "section": "middle"
+    },
+    {
+      "id": 211,
+      "screen_id": 2,
+      "row": "F",
+      "number": 11,
+      "section": "middle"
+    },
+    {
+      "id": 212,
+      "screen_id": 2,
+      "row": "F",
+      "number": 12,
+      "section": "middle"
+    },
+    {
+      "id": 213,
+      "screen_id": 2,
+      "row": "G",
+      "number": 1,
+      "section": "middle"
+    },
+    {
+      "id": 214,
+      "screen_id": 2,
+      "row": "G",
+      "number": 2,
+      "section": "middle"
+    },
+    {
+      "id": 215,
+      "screen_id": 2,
+      "row": "G",
+      "number": 3,
+      "section": "middle"
+    },
+    {
+      "id": 216,
+      "screen_id": 2,
+      "row": "G",
+      "number": 4,
+      "section": "middle"
+    },
+    {
+      "id": 217,
+      "screen_id": 2,
+      "row": "G",
+      "number": 5,
+      "section": "middle"
+    },
+    {
+      "id": 218,
+      "screen_id": 2,
+      "row": "G",
+      "number": 6,
+      "section": "middle"
+    },
+    {
+      "id": 219,
+      "screen_id": 2,
+      "row": "G",
+      "number": 7,
+      "section": "middle"
+    },
+    {
+      "id": 220,
+      "screen_id": 2,
+      "row": "G",
+      "number": 8,
+      "section": "middle"
+    },
+    {
+      "id": 221,
+      "screen_id": 2,
+      "row": "G",
+      "number": 9,
+      "section": "middle"
+    },
+    {
+      "id": 222,
+      "screen_id": 2,
+      "row": "G",
+      "number": 10,
+      "section": "middle"
+    },
+    {
+      "id": 223,
+      "screen_id": 2,
+      "row": "G",
+      "number": 11,
+      "section": "middle"
+    },
+    {
+      "id": 224,
+      "screen_id": 2,
+      "row": "G",
+      "number": 12,
+      "section": "middle"
+    },
+    {
+      "id": 225,
+      "screen_id": 2,
+      "row": "H",
+      "number": 1,
+      "section": "middle"
+    },
+    {
+      "id": 226,
+      "screen_id": 2,
+      "row": "H",
+      "number": 2,
+      "section": "middle"
+    },
+    {
+      "id": 227,
+      "screen_id": 2,
+      "row": "H",
+      "number": 3,
+      "section": "middle"
+    },
+    {
+      "id": 228,
+      "screen_id": 2,
+      "row": "H",
+      "number": 4,
+      "section": "middle"
+    },
+    {
+      "id": 229,
+      "screen_id": 2,
+      "row": "H",
+      "number": 5,
+      "section": "middle"
+    },
+    {
+      "id": 230,
+      "screen_id": 2,
+      "row": "H",
+      "number": 6,
+      "section": "middle"
+    },
+    {
+      "id": 231,
+      "screen_id": 2,
+      "row": "H",
+      "number": 7,
+      "section": "middle"
+    },
+    {
+      "id": 232,
+      "screen_id": 2,
+      "row": "H",
+      "number": 8,
+      "section": "middle"
+    },
+    {
+      "id": 233,
+      "screen_id": 2,
+      "row": "H",
+      "number": 9,
+      "section": "middle"
+    },
+    {
+      "id": 234,
+      "screen_id": 2,
+      "row": "H",
+      "number": 10,
+      "section": "middle"
+    },
+    {
+      "id": 235,
+      "screen_id": 2,
+      "row": "H",
+      "number": 11,
+      "section": "middle"
+    },
+    {
+      "id": 236,
+      "screen_id": 2,
+      "row": "H",
+      "number": 12,
+      "section": "middle"
+    },
+    {
+      "id": 237,
+      "screen_id": 2,
+      "row": "I",
+      "number": 1,
+      "section": "back"
+    },
+    {
+      "id": 238,
+      "screen_id": 2,
+      "row": "I",
+      "number": 2,
+      "section": "back"
+    },
+    {
+      "id": 239,
+      "screen_id": 2,
+      "row": "I",
+      "number": 3,
+      "section": "back"
+    },
+    {
+      "id": 240,
+      "screen_id": 2,
+      "row": "I",
+      "number": 4,
+      "section": "back"
+    },
+    {
+      "id": 241,
+      "screen_id": 2,
+      "row": "I",
+      "number": 5,
+      "section": "back"
+    },
+    {
+      "id": 242,
+      "screen_id": 2,
+      "row": "I",
+      "number": 6,
+      "section": "back"
+    },
+    {
+      "id": 243,
+      "screen_id": 2,
+      "row": "I",
+      "number": 7,
+      "section": "back"
+    },
+    {
+      "id": 244,
+      "screen_id": 2,
+      "row": "I",
+      "number": 8,
+      "section": "back"
+    },
+    {
+      "id": 245,
+      "screen_id": 2,
+      "row": "I",
+      "number": 9,
+      "section": "back"
+    },
+    {
+      "id": 246,
+      "screen_id": 2,
+      "row": "I",
+      "number": 10,
+      "section": "back"
+    },
+    {
+      "id": 247,
+      "screen_id": 2,
+      "row": "I",
+      "number": 11,
+      "section": "back"
+    },
+    {
+      "id": 248,
+      "screen_id": 2,
+      "row": "I",
+      "number": 12,
+      "section": "back"
+    },
+    {
+      "id": 249,
+      "screen_id": 2,
+      "row": "I",
+      "number": 13,
+      "section": "back"
+    },
+    {
+      "id": 250,
+      "screen_id": 2,
+      "row": "I",
+      "number": 14,
+      "section": "back"
+    },
+    {
+      "id": 251,
+      "screen_id": 2,
+      "row": "I",
+      "number": 15,
+      "section": "back"
+    },
+    {
+      "id": 252,
+      "screen_id": 2,
+      "row": "J",
+      "number": 1,
+      "section": "back"
+    },
+    {
+      "id": 253,
+      "screen_id": 2,
+      "row": "J",
+      "number": 2,
+      "section": "back"
+    },
+    {
+      "id": 254,
+      "screen_id": 2,
+      "row": "J",
+      "number": 3,
+      "section": "back"
+    },
+    {
+      "id": 255,
+      "screen_id": 2,
+      "row": "J",
+      "number": 4,
+      "section": "back"
+    },
+    {
+      "id": 256,
+      "screen_id": 2,
+      "row": "J",
+      "number": 5,
+      "section": "back"
+    },
+    {
+      "id": 257,
+      "screen_id": 2,
+      "row": "J",
+      "number": 6,
+      "section": "back"
+    },
+    {
+      "id": 258,
+      "screen_id": 2,
+      "row": "J",
+      "number": 7,
+      "section": "back"
+    },
+    {
+      "id": 259,
+      "screen_id": 2,
+      "row": "J",
+      "number": 8,
+      "section": "back"
+    },
+    {
+      "id": 260,
+      "screen_id": 2,
+      "row": "J",
+      "number": 9,
+      "section": "back"
+    },
+    {
+      "id": 261,
+      "screen_id": 2,
+      "row": "J",
+      "number": 10,
+      "section": "back"
+    },
+    {
+      "id": 262,
+      "screen_id": 2,
+      "row": "J",
+      "number": 11,
+      "section": "back"
+    },
+    {
+      "id": 263,
+      "screen_id": 2,
+      "row": "J",
+      "number": 12,
+      "section": "back"
+    },
+    {
+      "id": 264,
+      "screen_id": 2,
+      "row": "J",
+      "number": 13,
+      "section": "back"
+    },
+    {
+      "id": 265,
+      "screen_id": 2,
+      "row": "J",
+      "number": 14,
+      "section": "back"
+    },
+    {
+      "id": 266,
+      "screen_id": 2,
+      "row": "J",
+      "number": 15,
+      "section": "back"
+    },
+    {
+      "id": 267,
+      "screen_id": 2,
+      "row": "K",
+      "number": 1,
+      "section": "back"
+    },
+    {
+      "id": 268,
+      "screen_id": 2,
+      "row": "K",
+      "number": 2,
+      "section": "back"
+    },
+    {
+      "id": 269,
+      "screen_id": 2,
+      "row": "K",
+      "number": 3,
+      "section": "back"
+    },
+    {
+      "id": 270,
+      "screen_id": 2,
+      "row": "K",
+      "number": 4,
+      "section": "back"
+    },
+    {
+      "id": 271,
+      "screen_id": 2,
+      "row": "K",
+      "number": 5,
+      "section": "back"
+    },
+    {
+      "id": 272,
+      "screen_id": 2,
+      "row": "K",
+      "number": 6,
+      "section": "back"
+    },
+    {
+      "id": 273,
+      "screen_id": 2,
+      "row": "K",
+      "number": 7,
+      "section": "back"
+    },
+    {
+      "id": 274,
+      "screen_id": 2,
+      "row": "K",
+      "number": 8,
+      "section": "back"
+    },
+    {
+      "id": 275,
+      "screen_id": 2,
+      "row": "K",
+      "number": 9,
+      "section": "back"
+    },
+    {
+      "id": 276,
+      "screen_id": 2,
+      "row": "K",
+      "number": 10,
+      "section": "back"
+    },
+    {
+      "id": 277,
+      "screen_id": 2,
+      "row": "K",
+      "number": 11,
+      "section": "back"
+    },
+    {
+      "id": 278,
+      "screen_id": 2,
+      "row": "K",
+      "number": 12,
+      "section": "back"
+    },
+    {
+      "id": 279,
+      "screen_id": 2,
+      "row": "K",
+      "number": 13,
+      "section": "back"
+    },
+    {
+      "id": 280,
+      "screen_id": 2,
+      "row": "K",
+      "number": 14,
+      "section": "back"
+    },
+    {
+      "id": 281,
+      "screen_id": 2,
+      "row": "K",
+      "number": 15,
+      "section": "back"
+    },
+    {
+      "id": 282,
+      "screen_id": 2,
+      "row": "L",
+      "number": 1,
+      "section": "back"
+    },
+    {
+      "id": 283,
+      "screen_id": 2,
+      "row": "L",
+      "number": 2,
+      "section": "back"
+    },
+    {
+      "id": 284,
+      "screen_id": 2,
+      "row": "L",
+      "number": 3,
+      "section": "back"
+    },
+    {
+      "id": 285,
+      "screen_id": 2,
+      "row": "L",
+      "number": 4,
+      "section": "back"
+    },
+    {
+      "id": 286,
+      "screen_id": 2,
+      "row": "L",
+      "number": 5,
+      "section": "back"
+    },
+    {
+      "id": 287,
+      "screen_id": 2,
+      "row": "L",
+      "number": 6,
+      "section": "back"
+    },
+    {
+      "id": 288,
+      "screen_id": 2,
+      "row": "L",
+      "number": 7,
+      "section": "back"
+    },
+    {
+      "id": 289,
+      "screen_id": 2,
+      "row": "L",
+      "number": 8,
+      "section": "back"
+    },
+    {
+      "id": 290,
+      "screen_id": 2,
+      "row": "L",
+      "number": 9,
+      "section": "back"
+    },
+    {
+      "id": 291,
+      "screen_id": 2,
+      "row": "L",
+      "number": 10,
+      "section": "back"
+    },
+    {
+      "id": 292,
+      "screen_id": 2,
+      "row": "L",
+      "number": 11,
+      "section": "back"
+    },
+    {
+      "id": 293,
+      "screen_id": 2,
+      "row": "L",
+      "number": 12,
+      "section": "back"
+    },
+    {
+      "id": 294,
+      "screen_id": 2,
+      "row": "L",
+      "number": 13,
+      "section": "back"
+    },
+    {
+      "id": 295,
+      "screen_id": 2,
+      "row": "L",
+      "number": 14,
+      "section": "back"
+    },
+    {
+      "id": 296,
+      "screen_id": 2,
+      "row": "L",
+      "number": 15,
+      "section": "back"
+    }
+  ],
+  "seat_bookings": [
+    {
+      "id": 1,
+      "booking_id": 1,
+      "seat_id": 1
+    },
+    {
+      "id": 2,
+      "booking_id": 1,
+      "seat_id": 2
+    },
+    {
+      "id": 3,
+      "booking_id": 2,
+      "seat_id": 282
+    },
+    {
+      "id": 4,
+      "booking_id": 3,
+      "seat_id": 41
+    },
+    {
+      "id": 5,
+      "booking_id": 3,
+      "seat_id": 42
+    },
+    {
+      "id": 6,
+      "booking_id": 4,
+      "seat_id": 45
+    },
+    {
+      "id": 7,
+      "booking_id": 5,
+      "seat_id": 19
+    },
+    {
+      "id": 8,
+      "booking_id": 6,
+      "seat_id": 150
+    },
+    {
+      "id": 9,
+      "booking_id": 8,
+      "seat_id": 15
+    }
+  ]
+}

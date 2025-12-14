@@ -1,0 +1,56 @@
+[
+    {
+        "keywords": [
+            "parking",
+            "car",
+            "bike",
+            "vehicle"
+        ],
+        "answer": "Yes, we have a spacious underground parking facility for both cars and bikes. It is free for ticket holders."
+    },
+    {
+        "keywords": [
+            "refund",
+            "cancel",
+            "cancellation",
+            "money back"
+        ],
+        "answer": "Tickets can be cancelled up to 30 minutes before the showtime for a full refund. Refunds are processed within 3-5 business days."
+    },
+    {
+        "keywords": [
+            "location",
+            "address",
+            "where",
+            "place"
+        ],
+        "answer": "We are located at  bogarves road, near the Central Mall, Belagavi."
+    },
+    {
+        "keywords": [
+            "food",
+            "snack",
+            "drink",
+            "popcorn"
+        ],
+        "answer": "Outside food is not allowed. We have a concession stand serving popcorn, snacks, and beverages."
+    },
+    {
+        "keywords": [
+            "contact",
+            "phone",
+            "email",
+            "support"
+        ],
+        "answer": "You can reach our support team at support@anmolcinemas.com or call us at +91-9876543210."
+    },
+    {
+        "keywords": [
+            "price",
+            "cost",
+            "ticket",
+            "rate"
+        ],
+        "answer": "Ticket prices vary by movie and seat section. Generally, they range from ₹150 to ₹300."
+    }
+]
